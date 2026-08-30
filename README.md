@@ -107,24 +107,6 @@ D
 S
 ```
 
-## Project Structure
-
-```text
-VHDL-Memory-Design/
-│
-├── src/
-│   ├── elementaire.vhd
-│   └── memoire.vhd
-│
-├── testbench/
-│   └── memoire_tb.vhd
-│
-├── simulation/
-│
-├── README.md
-└── .gitignore
-```
-
 ## Tools
 
 The project can be simulated with a VHDL-compatible simulator such as:
